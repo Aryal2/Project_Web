@@ -277,3 +277,30 @@ h1, h2, h3, p { margin-top: 0; }
 .skill-number { font-size: 12px; }
 .project-type { font-size: 10px; }
 .project-link { display: inline-block; margin-top: 18px; color: var(--accent); font-size: 14px; font-weight: 700; }
+
+/* Contact */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+}
+
+.contact-links { margin-top: 28px; }
+.contact-links p { margin-bottom: 10px; }
+.contact-links a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.contact-note, .form-note { color: var(--muted); font-size: 12px; }
+.contact-form { display: grid; gap: 10px; }
+.contact-form label { margin-top: 8px; font-size: 14px; font-weight: 700; }
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.contact-form textarea { resize: vertical; }
+.contact-form .button { justify-self: start; margin-top: 10px; }
+.form-note { margin: 0; }
