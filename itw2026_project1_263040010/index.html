@@ -15,6 +15,12 @@
   <header class="site-header">
     <nav class="nav container" aria-label="Navigasi utama">
       <a class="brand" href="#beranda" aria-label="M. Ary Alvino, beranda"><span class="brand-mark">M.</span>Ary<span class="brand-muted">Alvino</span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Tampilkan menu navigasi">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <div class="nav-links">
         <a href="#tentang">Tentang</a>
         <a href="#skills">Skills</a>
@@ -27,28 +33,20 @@
   <main id="konten">
     <section class="hero container" id="beranda">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> MAHASISWA ITW 2026 · BELAJAR WEB</p>
+        <p class="eyebrow">Mahasiswa ITW 2026</p>
         <h1>Belajar web dari dasar,<br>membangun <span class="accent">karya digital.</span></h1>
         <p class="hero-description">Halo, saya <strong>M. Ary Alvino</strong>. Saya sedang mempelajari pengembangan web melalui latihan HTML dan CSS, mulai dari struktur semantik, tabel dan formulir, hingga layout responsif.</p>
         <a class="button button-primary" href="#tentang">Kenali saya</a>
-        <div class="hero-meta">
-          <span>ITW 2026</span>
-          <span class="meta-line"></span>
-          <span>HTML · CSS · WEB LAYOUT</span>
-        </div>
       </div>
       <figure class="hero-art" aria-label="Area foto profil">
         <div class="profile-card">
           <img src="img/Foto_Pribadi.jpeg" alt="Foto M. Ary Alvino">
-          <span class="profile-name">M. ARY ALVINO</span>
-          <span class="profile-caption">MAHASISWA IT · WEB DEVELOPMENT</span>
         </div>
       </figure>
-      <a class="scroll-cue" href="#tentang"><span></span> GULIR UNTUK MENJELAJAH</a>
     </section>
 
     <section class="about section container" id="tentang">
-      <div class="section-label"><span>01</span> / TENTANG SAYA</div>
+      <div class="section-label">Tentang saya</div>
       <div>
         <h2>Saya belajar teknologi dan menyukai dunia <span>otomotif.</span></h2>
         <p>Saya sedang belajar IT di Universitas Pasundan (Unpas). Di luar kuliah, saya hobi mengutak-atik motor dan menghabiskan waktu di bengkel. Saya juga sedang belajar membuat website dengan HTML dan CSS.</p>
@@ -58,27 +56,23 @@
 
     <section class="section container" id="skills">
       <div class="section-heading">
-        <div class="section-label"><span>02</span> / YANG SEDANG DIPELAJARI</div>
+        <div class="section-label">Yang sedang dipelajari</div>
         <h2>Belajar satu langkah <span>demi satu langkah.</span></h2>
       </div>
       <div class="card-grid card-grid-skills">
         <article class="card card-skill">
-          <span class="skill-number">01</span>
           <h3>HTML semantik</h3>
           <p>Menyusun halaman dengan elemen yang sesuai dan mudah dipahami.</p>
         </article>
         <article class="card card-skill">
-          <span class="skill-number">02</span>
           <h3>CSS</h3>
           <p>Mengatur warna, tipografi, jarak, dan tampilan setiap bagian.</p>
         </article>
         <article class="card card-skill">
-          <span class="skill-number">03</span>
           <h3>Layout</h3>
           <p>Berlatih menyusun konten dengan Flexbox dan CSS Grid.</p>
         </article>
         <article class="card card-skill">
-          <span class="skill-number">04</span>
           <h3>Desain responsif</h3>
           <p>Membuat halaman tetap nyaman dibaca di ponsel dan layar besar.</p>
         </article>
@@ -87,7 +81,7 @@
 
     <section class="section container" id="projects">
       <div class="section-heading">
-        <div class="section-label"><span>03</span> / LATIHAN PILIHAN</div>
+        <div class="section-label">Project pilihan</div>
         <h2>Beberapa hal yang <span>sudah saya buat.</span></h2>
         <p>Contoh latihan HTML dan CSS. Pilih kartu untuk melihat halaman project.</p>
       </div>
@@ -98,7 +92,7 @@
             <span class="project-type">HTML · TABEL</span>
             <h3>Jadwal MXGP</h3>
             <p>Latihan menyusun jadwal balapan dalam tabel yang rapi dan mudah dibaca.</p>
-            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+            <span class="project-link">Lihat project</span>
           </div>
         </a>
         <a class="card card-project" href="projects/sneakers-card/index.html">
@@ -107,7 +101,7 @@
             <span class="project-type">HTML · CSS</span>
             <h3>Kartu Produk Sneakers</h3>
             <p>Kartu produk dengan gambar, informasi harga, dan pilihan ukuran.</p>
-            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+            <span class="project-link">Lihat project</span>
           </div>
         </a>
         <a class="card card-project" href="projects/semantic-html/latihan1-after-semantic.html">
@@ -116,7 +110,7 @@
             <span class="project-type">HTML · SEMANTIK</span>
             <h3>Latihan Semantic HTML</h3>
             <p>Latihan menyusun halaman berita dengan elemen HTML yang memiliki makna.</p>
-            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+            <span class="project-link">Lihat project</span>
           </div>
         </a>
         <a class="card card-project" href="projects/streamer-page/index.html">
@@ -125,7 +119,7 @@
             <span class="project-type">HTML · CSS · LAYOUT</span>
             <h3>Halaman Z-Gamer</h3>
             <p>Latihan membuat halaman profil streamer dengan jadwal dan layout responsif.</p>
-            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+            <span class="project-link">Lihat project</span>
           </div>
         </a>
       </div>
@@ -133,7 +127,7 @@
 
     <section class="section container contact-section" id="contact">
       <div class="section-heading">
-        <div class="section-label"><span>04</span> / KONTAK</div>
+        <div class="section-label">Kontak</div>
         <h2>Ada yang ingin <span>dibicarakan?</span></h2>
         <p>Silakan kirim pesan atau hubungi saya melalui tautan berikut.</p>
         <div class="contact-links">
