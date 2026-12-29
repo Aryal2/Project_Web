@@ -46,5 +46,124 @@
       </figure>
       <a class="scroll-cue" href="#tentang"><span></span> GULIR UNTUK MENJELAJAH</a>
     </section>
+
+    <section class="about section container" id="tentang">
+      <div class="section-label"><span>01</span> / TENTANG SAYA</div>
+      <div class="about-content">
+        <h2>Saya belajar teknologi dan menyukai dunia <span>otomotif.</span></h2>
+        <p>Saya sedang belajar IT di Universitas Pasundan (Unpas). Di luar kuliah, saya hobi mengutak-atik motor dan menghabiskan waktu di bengkel. Saya juga sedang belajar membuat website dengan HTML dan CSS.</p>
+        <p>Tujuan saya adalah terus berlatih, memahami cara kerja web, dan mengembangkan hasil latihan menjadi karya yang lebih baik.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <div class="section-label"><span>02</span> / YANG SEDANG DIPELAJARI</div>
+        <h2>Belajar satu langkah <span>demi satu langkah.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <span class="skill-number">01</span>
+          <h3>HTML semantik</h3>
+          <p>Menyusun halaman dengan elemen yang sesuai dan mudah dipahami.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">02</span>
+          <h3>CSS</h3>
+          <p>Mengatur warna, tipografi, jarak, dan tampilan setiap bagian.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">03</span>
+          <h3>Layout</h3>
+          <p>Berlatih menyusun konten dengan Flexbox dan CSS Grid.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">04</span>
+          <h3>Desain responsif</h3>
+          <p>Membuat halaman tetap nyaman dibaca di ponsel dan layar besar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div class="section-label"><span>03</span> / LATIHAN PILIHAN</div>
+        <h2>Beberapa hal yang <span>sudah saya buat.</span></h2>
+        <p>Contoh latihan HTML dan CSS. Pilih kartu untuk melihat halaman project.</p>
+      </div>
+      <div class="projects-grid">
+        <a class="project-card" href="projects/mxgp-schedule/index.html">
+          <img src="img/project-mxgp.png" alt="Tangkapan halaman jadwal balap MXGP">
+          <div class="project-copy">
+            <span class="project-type">HTML · TABEL</span>
+            <h3>Jadwal MXGP</h3>
+            <p>Latihan menyusun jadwal balapan dalam tabel yang rapi dan mudah dibaca.</p>
+            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="project-card" href="projects/sneakers-card/index.html">
+          <img src="img/project-sneakers.png" alt="Tangkapan kartu produk sneakers merah">
+          <div class="project-copy">
+            <span class="project-type">HTML · CSS</span>
+            <h3>Kartu Produk Sneakers</h3>
+            <p>Kartu produk dengan gambar, informasi harga, dan pilihan ukuran.</p>
+            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="project-card" href="projects/semantic-html/latihan1-after-semantic.html">
+          <img src="img/project-semantic.png" alt="Tangkapan halaman latihan Semantic HTML">
+          <div class="project-copy">
+            <span class="project-type">HTML · SEMANTIK</span>
+            <h3>Latihan Semantic HTML</h3>
+            <p>Latihan menyusun halaman berita dengan elemen HTML yang memiliki makna.</p>
+            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="project-card" href="projects/streamer-page/index.html">
+          <img src="img/project-streamer.png" alt="Tangkapan halaman profil dan jadwal Z-Gamer">
+          <div class="project-copy">
+            <span class="project-type">HTML · CSS · LAYOUT</span>
+            <h3>Halaman Z-Gamer</h3>
+            <p>Latihan membuat halaman profil streamer dengan jadwal dan layout responsif.</p>
+            <span class="project-link">Lihat project <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading">
+        <div class="section-label"><span>04</span> / KONTAK</div>
+        <h2>Ada yang ingin <span>dibicarakan?</span></h2>
+        <p>Silakan kirim pesan atau hubungi saya melalui tautan berikut.</p>
+        <div class="contact-links">
+          <p>Email: <a href="mailto:aryalvino5@gmail.com">aryalvino5@gmail.com</a></p>
+          <p>Instagram: <a href="https://www.instagram.com/arylyv_x/">@arylyv_x</a></p>
+          <p class="contact-note">Ganti alamat email dan akun media sosial ini dengan milikmu sebelum website dipublikasikan.</p>
+        </div>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/FORM_ID" method="post">
+        <label for="contact-name">Nama</label>
+        <input type="text" id="contact-name" name="name" autocomplete="name" required>
+
+        <label for="contact-email">Email</label>
+        <input type="email" id="contact-email" name="email" autocomplete="email" required>
+
+        <label for="contact-message">Pesan</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+        <button class="button button-primary" type="submit">Kirim pesan <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Hubungkan form ke akun Formspree milikmu dengan mengganti FORM_ID.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#beranda"><span class="brand-mark">M.</span>Ary<span class="brand-muted">Alvino</span></a>
+      <p>© 2026 M. Ary Alvino · Dibuat dengan HTML dan CSS.</p>
+      <a class="back-to-top" href="#beranda">Kembali ke atas ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
