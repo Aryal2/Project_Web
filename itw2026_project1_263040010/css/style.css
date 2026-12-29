@@ -319,3 +319,20 @@ h1, h2, h3, p { margin-top: 0; }
 .footer-content p { margin: 0; color: var(--muted); font-size: 13px; }
 .back-to-top { color: var(--accent); font-size: 14px; }
 
+/* Aksesibilitas */
+.skip-link {
+  position: fixed;
+  z-index: 10;
+  top: -60px;
+  left: 12px;
+  padding: 10px 14px;
+  background: var(--accent);
+  color: var(--background);
+}
+
+.skip-link:focus { top: 12px; }
+a:focus-visible, button:focus-visible, input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
