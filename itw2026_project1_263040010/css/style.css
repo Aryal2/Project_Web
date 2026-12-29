@@ -304,3 +304,18 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-form textarea { resize: vertical; }
 .contact-form .button { justify-self: start; margin-top: 10px; }
 .form-note { margin: 0; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); }
+
+.footer-content {
+  display: flex;
+  min-height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-content p { margin: 0; color: var(--muted); font-size: 13px; }
+.back-to-top { color: var(--accent); font-size: 14px; }
+
